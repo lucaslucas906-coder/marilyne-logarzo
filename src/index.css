@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-warm-dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    width: 100%;
+    margin: 0;
+    text-align: left;
+    border: none;
+    min-height: 100vh;
+    display: block;
+  }
+}
+
+@layer components {
+  .input-field {
+    @apply w-full bg-white/5 border border-white/10 text-white placeholder-white/30 font-sans text-sm px-4 py-3 focus:outline-none focus:border-champagne transition-colors;
+  }
+}
